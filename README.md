@@ -7,7 +7,7 @@
 [![Platform](https://img.shields.io/badge/OS-Windows%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows)](https://microsoft.com/windows)
 [![Offline](https://img.shields.io/badge/Mode-100%25%20Offline%20%7C%200%20Token-a855f7?style=for-the-badge)](https://github.com/oziajayakan/Theme-Antigravity)
 [![Antigravity](https://img.shields.io/badge/Antigravity-v2.41.3-c084fc?style=for-the-badge)](https://github.com/oziajayakan/Theme-Antigravity/releases)
-[![Saweria](https://img.shields.io/badge/Saweria-Traktir%20Kopi-E3A008?style=for-the-badge&logo=coffee&logoColor=black)](https://saweria.co/kyoajh)
+[![Saweria](https://img.shields.io/badge/Saweria-Traktir%20Kopi-E3A008?style=for-the-badge&logo=coffee&logoColor=black)](https://saweria.co/kyokundesu)
 
 <br/>
 
@@ -15,7 +15,7 @@
 
 *🌸 Fern Living Character (Layered): Rambut kiri/kanan, kepala, kelopak mata berkedip, & tubuh terpisah — beranimasi hembusan angin halus di pojok kiri bawah sidebar.*
 
-**[📦 Releases (v1.0 & v2.0)](https://github.com/oziajayakan/Theme-Antigravity/tags)** • **[☕ Saweria](https://saweria.co/kyoajh)**
+**[📦 Releases (v1.0 & v2.0)](https://github.com/oziajayakan/Theme-Antigravity/tags)** • **[☕ Saweria](https://saweria.co/kyokundesu)**
 
 </div>
 
@@ -89,7 +89,7 @@ Kalo tema ini bikin tampilan Antigravity lu makin estetik, traktir kopi di sini:
 
 [![Dukung kyoajh](https://img.shields.io/badge/Saweria-Dukung%20kyoajh-E3A008?style=for-the-badge&logo=coffee&logoColor=black)](https://saweria.co/kyoajh)
 
-👉 **[saweria.co/kyoajh](https://saweria.co/kyoajh)** 👈
+👉 **[saweria.co/kyoajh](https://saweria.co/kyokundesu)** 👈
 
 </div>
 
