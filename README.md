@@ -87,9 +87,8 @@ Kalo tema ini bikin tampilan Antigravity lu makin estetik, traktir kopi di sini:
 
 <div align="center">
 
-[![Dukung kyoajh](https://img.shields.io/badge/Saweria-Dukung%20kyoajh-E3A008?style=for-the-badge&logo=coffee&logoColor=black)](https://saweria.co/kyoajh)
-
-👉 **[saweria.co/kyoajh](https://saweria.co/kyokundesu)** 👈
+[![Dukung kyoajh](https://img.shields.io/badge/Saweria-Dukung%20kyoajh-E3A008?style=for-the-badge&logo=coffee&logoColor=black)](https://saweria.co/kyokundesu)
+👆👆👆👆👆
 
 </div>
 
